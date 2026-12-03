@@ -77,7 +77,7 @@ const x=N(ev(b));if(isE(x))return x;const y=N(ev(c));if(isE(y))return y;
 if(a=='+')return fin(x+y);if(a=='-')return fin(x-y);if(a=='*')return fin(x*y);
 if(a=='/')return y===0?ED:fin(x/y);
 if(x===0&&y===0)return EN;if(x===0&&y<0)return ED;
-const p=Math.pow(x,y);return Number.isNaN(p)?EN:fin(p)}
+const p=x**y;return Number.isNaN(p)?EN:fin(p)}
 const fmt=v=>isE(v)?v.e:typeof v=='string'?JSON.stringify(v):typeof v=='boolean'?v?'TRUE':'FALSE':v===null?'0':String(v||0);
 return ord.map(rf=>`${rf}\t${fmt(get(at(rf)[0],at(rf)[1]))}\n`).join('')}
 for(const id of D(I).sort()){M(J(O,id),{recursive:true});W(J(O,id,'values.txt'),book(R(J(I,id,'workbook.txt'),'utf8')))}
